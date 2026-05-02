@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "description": "Legacy block → modern block mapping (id + state).",
+  "entries": [
+
+
+
+    {
+      "removed_in": "1.21.40",
+      "old_block": "minecraft:skull",
+      "replacements": [{ "new_block": "minecraft:zombie_head" }]
+    },
+
+
+
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:stonebrick",
+      "replacements": [
+        { "when": { "variant": "stonebrick" }, "new_block": "minecraft:stone_bricks" },
+        { "when": { "variant": "mossy_stonebrick" }, "new_block": "minecraft:mossy_stone_bricks" },
+        { "when": { "variant": "cracked_stonebrick" }, "new_block": "minecraft:cracked_stone_bricks" },
+        { "when": { "variant": "chiseled_stonebrick" }, "new_block": "minecraft:chiseled_stone_bricks" }
+      ]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:double_stone_block_slab",
+      "replacements": [{ "new_block": "minecraft:stone_brick_double_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:stone_block_slab2",
+      "replacements": [{ "new_block": "minecraft:smooth_sandstone_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:double_stone_block_slab2",
+      "replacements": [{ "new_block": "minecraft:smooth_sandstone_double_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:stone_block_slab3",
+      "replacements": [{ "new_block": "minecraft:end_stone_brick_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:double_stone_block_slab3",
+      "replacements": [{ "new_block": "minecraft:end_stone_brick_double_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:stone_block_slab4",
+      "replacements": [{ "new_block": "minecraft:normal_stone_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:double_stone_block_slab4",
+      "replacements": [{ "new_block": "minecraft:normal_stone_double_slab" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:coral_fan_hang",
+      "replacements": [{ "new_block": "minecraft:brain_coral_fan" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:coral_fan_hang2",
+      "replacements": [{ "new_block": "minecraft:brain_coral_fan" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:coral_fan_hang3",
+      "replacements": [{ "new_block": "minecraft:brain_coral_fan" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:yellow_flower",
+      "replacements": [{ "new_block": "minecraft:dandelion" }]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:monster_egg",
+      "replacements": [
+        { "when": { "monster_egg_stone_type": "stone" }, "new_block": "minecraft:infested_stone" },
+        { "when": { "monster_egg_stone_type": "cobblestone" }, "new_block": "minecraft:infested_cobblestone" },
+        { "when": { "monster_egg_stone_type": "stone_brick" }, "new_block": "minecraft:infested_stone_bricks" },
+        { "when": { "monster_egg_stone_type": "mossy_stone_brick" }, "new_block": "minecraft:infested_mossy_stone_bricks" },
+        { "when": { "monster_egg_stone_type": "cracked_stone_brick" }, "new_block": "minecraft:infested_cracked_stone_bricks" },
+        { "when": { "monster_egg_stone_type": "chiseled_stone_brick" }, "new_block": "minecraft:infested_chiseled_stone_bricks" }
+      ]
+    },
+    {
+      "removed_in": "1.21.20",
+      "old_block": "minecraft:light_block",
+      "replacements": [{ "new_block": "minecraft:light_block_0" }]
+    },
+
+
+
+    {
+      "removed_in": "1.21.0",
+      "old_block": "minecraft:stone_block_slab",
+      "replacements": [{ "new_block": "minecraft:stone_brick_slab" }]
+    },
+    {
+      "removed_in": "1.21.0",
+      "old_block": "minecraft:tallgrass",
+      "replacements": [
+        { "when": { "tall_grass_type": "fern" }, "new_block": "minecraft:fern" },
+        { "when": { "tall_grass_type": "snow" }, "new_block": "minecraft:fern" },
+        { "when": { "tall_grass_type": "tall" }, "new_block": "minecraft:short_grass" },
+        { "when": { "tall_grass_type": "default" }, "new_block": "minecraft:short_grass" }
+      ]
+    },
+    {
+      "removed_in": "1.21.0",
+      "old_block": "minecraft:double_plant",
+      "replacements": [
+        { "when": { "double_plant_type": "rose" }, "new_block": "minecraft:rose_bush" },
+        { "when": { "double_plant_type": "fern" }, "new_block": "minecraft:large_fern" },
+        { "when": { "double_plant_type": "grass" }, "new_block": "minecraft:tall_grass" },
+        { "when": { "double_plant_type": "syringa" }, "new_block": "minecraft:lilac" },
+        { "when": { "double_plant_type": "paeonia" }, "new_block": "minecraft:peony" },
+        { "when": { "double_plant_type": "sunflower" }, "new_block": "minecraft:sunflower" }
+      ]
+    },
+    {
+      "removed_in": "1.21.0",
+      "old_block": "minecraft:coral_block",
+      "replacements": [{ "new_block": "minecraft:brain_coral_block" }]
+    },
+
+
+
+    {
+      "removed_in": "1.20.80",
+      "old_block": "minecraft:coral_fan",
+      "replacements": [{ "new_block": "minecraft:brain_coral_fan" }]
+    },
+    {
+      "removed_in": "1.20.80",
+      "old_block": "minecraft:coral_fan_dead",
+      "replacements": [{ "new_block": "minecraft:dead_brain_coral_fan" }]
+    },
+    {
+      "removed_in": "1.20.80",
+      "old_block": "minecraft:sapling",
+      "replacements": [
+        { "when": { "sapling_type": "oak" }, "new_block": "minecraft:oak_sapling" },
+        { "when": { "sapling_type": "spruce" }, "new_block": "minecraft:spruce_sapling" },
+        { "when": { "sapling_type": "birch" }, "new_block": "minecraft:birch_sapling" },
+        { "when": { "sapling_type": "jungle" }, "new_block": "minecraft:jungle_sapling" },
+        { "when": { "sapling_type": "acacia" }, "new_block": "minecraft:acacia_sapling" },
+        { "when": { "sapling_type": "dark_oak" }, "new_block": "minecraft:dark_oak_sapling" }
+      ]
+    },
+    {
+      "removed_in": "1.20.80",
+      "old_block": "minecraft:red_flower",
+      "replacements": [
+        { "when": { "flower_type": "oxeye" }, "new_block": "minecraft:oxeye_daisy" },
+        { "when": { "flower_type": "poppy" }, "new_block": "minecraft:poppy" },
+        { "when": { "flower_type": "orchid" }, "new_block": "minecraft:blue_orchid" },
+        { "when": { "flower_type": "allium" }, "new_block": "minecraft:allium" },
+        { "when": { "flower_type": "houstonia" }, "new_block": "minecraft:azure_bluet" },
+        { "when": { "flower_type": "tulip_red" }, "new_block": "minecraft:red_tulip" },
+        { "when": { "flower_type": "tulip_pink" }, "new_block": "minecraft:pink_tulip" },
+        { "when": { "flower_type": "cornflower" }, "new_block": "minecraft:cornflower" },
+        { "when": { "flower_type": "tulip_white" }, "new_block": "minecraft:white_tulip" },
+        { "when": { "flower_type": "tulip_orange" }, "new_block": "minecraft:orange_tulip" },
+        { "when": { "flower_type": "lily_of_the_valley" }, "new_block": "minecraft:lily_of_the_valley" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:wooden_slab",
+      "replacements": [
+        { "when": { "wood_type": "oak" }, "new_block": "minecraft:oak_slab" },
+        { "when": { "wood_type": "spruce" }, "new_block": "minecraft:spruce_slab" },
+        { "when": { "wood_type": "birch" }, "new_block": "minecraft:birch_slab" },
+        { "when": { "wood_type": "jungle" }, "new_block": "minecraft:jungle_slab" },
+        { "when": { "wood_type": "acacia" }, "new_block": "minecraft:acacia_slab" },
+        { "when": { "wood_type": "dark_oak" }, "new_block": "minecraft:dark_oak_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:double_wooden_slab",
+      "replacements": [
+        { "when": { "wood_type": "oak" }, "new_block": "minecraft:oak_double_slab" },
+        { "when": { "wood_type": "spruce" }, "new_block": "minecraft:spruce_double_slab" },
+        { "when": { "wood_type": "birch" }, "new_block": "minecraft:birch_double_slab" },
+        { "when": { "wood_type": "jungle" }, "new_block": "minecraft:jungle_double_slab" },
+        { "when": { "wood_type": "acacia" }, "new_block": "minecraft:acacia_double_slab" },
+        { "when": { "wood_type": "dark_oak" }, "new_block": "minecraft:dark_oak_double_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:wood",
+      "replacements": [
+        { "when": { "wood_type": "oak" }, "new_block": "minecraft:oak_wood" },
+        { "when": { "wood_type": "spruce" }, "new_block": "minecraft:spruce_wood" },
+        { "when": { "wood_type": "birch" }, "new_block": "minecraft:birch_wood" },
+        { "when": { "wood_type": "jungle" }, "new_block": "minecraft:jungle_wood" },
+        { "when": { "wood_type": "acacia" }, "new_block": "minecraft:acacia_wood" },
+        { "when": { "wood_type": "dark_oak" }, "new_block": "minecraft:dark_oak_wood" }
+      ]
+    },
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:leaves",
+      "replacements": [
+        { "when": { "old_leaf_type": "oak" }, "new_block": "minecraft:oak_leaves" },
+        { "when": { "old_leaf_type": "spruce" }, "new_block": "minecraft:spruce_leaves" },
+        { "when": { "old_leaf_type": "birch" }, "new_block": "minecraft:birch_leaves" },
+        { "when": { "old_leaf_type": "jungle" }, "new_block": "minecraft:jungle_leaves" }
+      ]
+    },
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:leaves2",
+      "replacements": [
+        { "when": { "new_leaf_type": "acacia" }, "new_block": "minecraft:acacia_leaves" },
+        { "when": { "new_leaf_type": "dark_oak" }, "new_block": "minecraft:dark_oak_leaves" }
+      ]
+    },
+    {
+      "removed_in": "1.20.70",
+      "old_block": "minecraft:grass",
+      "replacements": [{ "new_block": "minecraft:grass_block" }]
+    },
+
+
+
+    {
+      "removed_in": "1.20.50",
+      "old_block": "minecraft:planks",
+      "replacements": [
+        { "when": { "wood_type": "oak" }, "new_block": "minecraft:oak_planks" },
+        { "when": { "wood_type": "spruce" }, "new_block": "minecraft:spruce_planks" },
+        { "when": { "wood_type": "birch" }, "new_block": "minecraft:birch_planks" },
+        { "when": { "wood_type": "jungle" }, "new_block": "minecraft:jungle_planks" },
+        { "when": { "wood_type": "acacia" }, "new_block": "minecraft:acacia_planks" },
+        { "when": { "wood_type": "dark_oak" }, "new_block": "minecraft:dark_oak_planks" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.20.30",
+      "old_block": "minecraft:stained_hardened_clay",
+      "replacements": [
+        { "when": { "color": "white" }, "new_block": "minecraft:white_terracotta" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_terracotta" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_terracotta" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_terracotta" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_terracotta" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_terracotta" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_terracotta" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_terracotta" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_terracotta" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_terracotta" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_terracotta" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_terracotta" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_terracotta" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_terracotta" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_terracotta" },
+        { "when": { "color": "black" }, "new_block": "minecraft:black_terracotta" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.20.10",
+      "old_block": "minecraft:shulker_box",
+      "replacements": [{ "new_block": "minecraft:undyed_shulker_box" }]
+    },
+    {
+      "removed_in": "1.20.10",
+      "old_block": "minecraft:concrete_powder",
+      "replacements": [
+        { "when": { "color": "white" }, "new_block": "minecraft:white_concrete_powder" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_concrete_powder" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_concrete_powder" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_concrete_powder" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_concrete_powder" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_concrete_powder" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_concrete_powder" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_concrete_powder" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_concrete_powder" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_concrete_powder" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_concrete_powder" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_concrete_powder" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_concrete_powder" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_concrete_powder" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_concrete_powder" },
+        { "when": { "color": "black" }, "new_block": "minecraft:black_concrete_powder" }
+      ]
+    },
+    {
+      "removed_in": "1.20.10",
+      "old_block": "minecraft:concrete",
+      "replacements": [
+        { "when": { "color": "white" }, "new_block": "minecraft:white_concrete" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_concrete" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_concrete" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_concrete" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_concrete" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_concrete" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_concrete" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_concrete" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_concrete" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_concrete" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_concrete" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_concrete" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_concrete" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_concrete" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_concrete" },
+        { "when": { "color": "black" }, "new_block": "minecraft:black_concrete" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.20.0",
+      "old_block": "minecraft:coral",
+      "replacements": [
+        { "when": { "coral_color": "blue" }, "new_block": "minecraft:tube_coral" },
+        { "when": { "coral_color": "pink" }, "new_block": "minecraft:brain_coral" },
+        { "when": { "coral_color": "purple" }, "new_block": "minecraft:bubble_coral" },
+        { "when": { "coral_color": "red" }, "new_block": "minecraft:fire_coral" },
+        { "when": { "coral_color": "yellow" }, "new_block": "minecraft:horn_coral" }
+      ]
+    },
+    {
+      "removed_in": "1.20.0",
+      "old_block": "minecraft:lava_cauldron",
+      "replacements": [{ "new_block": "minecraft:cauldron" }]
+    },
+    {
+      "removed_in": "1.20.0",
+      "old_block": "minecraft:wool",
+      "replacements": [
+        { "when": { "color": "white" }, "new_block": "minecraft:white_wool" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_wool" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_wool" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_wool" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_wool" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_wool" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_wool" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_wool" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_wool" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_wool" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_wool" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_wool" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_wool" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_wool" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_wool" },
+        { "when": { "color": "black" }, "new_block": "minecraft:black_wool" }
+      ]
+    },
+    {
+      "removed_in": "1.20.0",
+      "old_block": "minecraft:carpet",
+      "replacements": [
+        { "when": { "color": "white" }, "new_block": "minecraft:white_carpet" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_carpet" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_carpet" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_carpet" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_carpet" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_carpet" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_carpet" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_carpet" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_carpet" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_carpet" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_carpet" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_carpet" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_carpet" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_carpet" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_carpet" },
+        { "when": { "color": "black" }, "new_block": "minecraft:black_carpet" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.19.80",
+      "old_block": "minecraft:fence",
+      "replacements": [
+        { "when": { "wood_type": "oak" }, "new_block": "minecraft:oak_fence" },
+        { "when": { "wood_type": "spruce" }, "new_block": "minecraft:spruce_fence" },
+        { "when": { "wood_type": "birch" }, "new_block": "minecraft:birch_fence" },
+        { "when": { "wood_type": "jungle" }, "new_block": "minecraft:jungle_fence" },
+        { "when": { "wood_type": "acacia" }, "new_block": "minecraft:acacia_fence" },
+        { "when": { "wood_type": "dark_oak" }, "new_block": "minecraft:dark_oak_fence" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:stone_slab",
+      "replacements": [
+        { "when": { "stone_slab_type": "wood" }, "new_block": "minecraft:petrified_oak_slab" },
+        { "when": { "stone_slab_type": "brick" }, "new_block": "minecraft:brick_slab" },
+        { "when": { "stone_slab_type": "quartz" }, "new_block": "minecraft:quartz_slab" },
+        { "when": { "stone_slab_type": "sandstone" }, "new_block": "minecraft:sandstone_slab" },
+        { "when": { "stone_slab_type": "cobblestone" }, "new_block": "minecraft:cobblestone_slab" },
+        { "when": { "stone_slab_type": "stone_brick" }, "new_block": "minecraft:stone_brick_slab" },
+        { "when": { "stone_slab_type": "smooth_stone" }, "new_block": "minecraft:smooth_stone_slab" },
+        { "when": { "stone_slab_type": "nether_brick" }, "new_block": "minecraft:nether_brick_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:double_stone_slab",
+      "replacements": [
+        { "when": { "stone_slab_type": "wood" }, "new_block": "minecraft:petrified_oak_double_slab" },
+        { "when": { "stone_slab_type": "brick" }, "new_block": "minecraft:brick_double_slab" },
+        { "when": { "stone_slab_type": "quartz" }, "new_block": "minecraft:quartz_double_slab" },
+        { "when": { "stone_slab_type": "sandstone" }, "new_block": "minecraft:sandstone_double_slab" },
+        { "when": { "stone_slab_type": "cobblestone" }, "new_block": "minecraft:cobblestone_double_slab" },
+        { "when": { "stone_slab_type": "stone_brick" }, "new_block": "minecraft:stone_brick_double_slab" },
+        { "when": { "stone_slab_type": "smooth_stone" }, "new_block": "minecraft:smooth_stone_double_slab" },
+        { "when": { "stone_slab_type": "nether_brick" }, "new_block": "minecraft:nether_brick_double_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:stone_slab2",
+      "replacements": [
+        { "when": { "stone_slab_type_2": "purpur" }, "new_block": "minecraft:purpur_slab" },
+        { "when": { "stone_slab_type_2": "red_sandstone" }, "new_block": "minecraft:red_sandstone_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_rough" }, "new_block": "minecraft:prismarine_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_dark" }, "new_block": "minecraft:dark_prismarine_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_brick" }, "new_block": "minecraft:prismarine_brick_slab" },
+        { "when": { "stone_slab_type_2": "mossy_cobblestone" }, "new_block": "minecraft:mossy_cobblestone_slab" },
+        { "when": { "stone_slab_type_2": "smooth_sandstone" }, "new_block": "minecraft:smooth_sandstone_slab" },
+        { "when": { "stone_slab_type_2": "red_nether_brick" }, "new_block": "minecraft:red_nether_brick_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:double_stone_slab2",
+      "replacements": [
+        { "when": { "stone_slab_type_2": "purpur" }, "new_block": "minecraft:purpur_double_slab" },
+        { "when": { "stone_slab_type_2": "red_sandstone" }, "new_block": "minecraft:red_sandstone_double_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_rough" }, "new_block": "minecraft:prismarine_double_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_dark" }, "new_block": "minecraft:dark_prismarine_double_slab" },
+        { "when": { "stone_slab_type_2": "prismarine_brick" }, "new_block": "minecraft:prismarine_brick_double_slab" },
+        { "when": { "stone_slab_type_2": "mossy_cobblestone" }, "new_block": "minecraft:mossy_cobblestone_double_slab" },
+        { "when": { "stone_slab_type_2": "smooth_sandstone" }, "new_block": "minecraft:smooth_sandstone_double_slab" },
+        { "when": { "stone_slab_type_2": "red_nether_brick" }, "new_block": "minecraft:red_nether_brick_double_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:stone_slab3",
+      "replacements": [
+        { "when": { "stone_slab_type_3": "andesite" }, "new_block": "minecraft:andesite_slab" },
+        { "when": { "stone_slab_type_3": "polished_andesite" }, "new_block": "minecraft:polished_andesite_slab" },
+        { "when": { "stone_slab_type_3": "diorite" }, "new_block": "minecraft:diorite_slab" },
+        { "when": { "stone_slab_type_3": "polished_diorite" }, "new_block": "minecraft:polished_diorite_slab" },
+        { "when": { "stone_slab_type_3": "granite" }, "new_block": "minecraft:granite_slab" },
+        { "when": { "stone_slab_type_3": "polished_granite" }, "new_block": "minecraft:polished_granite_slab" },
+        { "when": { "stone_slab_type_3": "end_stone_brick" }, "new_block": "minecraft:end_stone_brick_slab" },
+        { "when": { "stone_slab_type_3": "smooth_red_sandstone" }, "new_block": "minecraft:smooth_red_sandstone_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:double_stone_slab3",
+      "replacements": [
+        { "when": { "stone_slab_type_3": "andesite" }, "new_block": "minecraft:andesite_double_slab" },
+        { "when": { "stone_slab_type_3": "polished_andesite" }, "new_block": "minecraft:polished_andesite_double_slab" },
+        { "when": { "stone_slab_type_3": "diorite" }, "new_block": "minecraft:diorite_double_slab" },
+        { "when": { "stone_slab_type_3": "polished_diorite" }, "new_block": "minecraft:polished_diorite_double_slab" },
+        { "when": { "stone_slab_type_3": "granite" }, "new_block": "minecraft:granite_double_slab" },
+        { "when": { "stone_slab_type_3": "polished_granite" }, "new_block": "minecraft:polished_granite_double_slab" },
+        { "when": { "stone_slab_type_3": "end_stone_brick" }, "new_block": "minecraft:end_stone_brick_double_slab" },
+        { "when": { "stone_slab_type_3": "smooth_red_sandstone" }, "new_block": "minecraft:smooth_red_sandstone_double_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:stone_slab4",
+      "replacements": [
+        { "when": { "stone_slab_type_4": "stone" }, "new_block": "minecraft:normal_stone_slab" },
+        { "when": { "stone_slab_type_4": "smooth_quartz" }, "new_block": "minecraft:smooth_quartz_slab" },
+        { "when": { "stone_slab_type_4": "cut_sandstone" }, "new_block": "minecraft:cut_sandstone_slab" },
+        { "when": { "stone_slab_type_4": "cut_red_sandstone" }, "new_block": "minecraft:cut_red_sandstone_slab" },
+        { "when": { "stone_slab_type_4": "mossy_stone_brick" }, "new_block": "minecraft:mossy_stone_brick_slab" }
+      ]
+    },
+    {
+      "removed_in": "1.19.0",
+      "old_block": "minecraft:double_stone_slab4",
+      "replacements": [
+        { "when": { "stone_slab_type_4": "stone" }, "new_block": "minecraft:normal_stone_double_slab" },
+        { "when": { "stone_slab_type_4": "smooth_quartz" }, "new_block": "minecraft:smooth_quartz_double_slab" },
+        { "when": { "stone_slab_type_4": "cut_sandstone" }, "new_block": "minecraft:cut_sandstone_double_slab" },
+        { "when": { "stone_slab_type_4": "cut_red_sandstone" }, "new_block": "minecraft:cut_red_sandstone_double_slab" },
+        { "when": { "stone_slab_type_4": "mossy_stone_brick" }, "new_block": "minecraft:mossy_stone_brick_double_slab" }
+      ]
+    },
+
+
+
+    {
+      "removed_in": "1.18.30",
+      "old_block": "minecraft:seaLantern",
+      "replacements": [{ "new_block": "minecraft:sea_lantern" }]
+    },
+    {
+      "removed_in": "1.18.30",
+      "old_block": "minecraft:pistonArmCollision",
+      "replacements": [{ "new_block": "minecraft:piston_arm_collision" }]
+    },
+    {
+      "removed_in": "1.18.30",
+      "old_block": "minecraft:stickyPistonArmCollision",
+      "replacements": [{ "new_block": "minecraft:sticky_piston_arm_collision" }]
+    },
+    {
+      "removed_in": "1.18.30",
+      "old_block": "minecraft:invisiblebedrock",
+      "replacements": [{ "new_block": "minecraft:invisible_bedrock" }]
+    },
+    {
+      "removed_in": "1.18.30",
+      "old_block": "minecraft:movingBlock",
+      "replacements": [{ "new_block": "minecraft:moving_block" }]
+    },
+
+
+
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:banner",
+      "replacements": [{ "new_block": "minecraft:white_standing_banner" }]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:standing_banner",
+      "replacements": [{ "new_block": "minecraft:white_standing_banner" }]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:wall_banner",
+      "replacements": [{ "new_block": "minecraft:white_wall_banner" }]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:stained_glass",
+      "replacements": [
+        { "when": { "color": "black" }, "new_block": "minecraft:black_stained_glass" },
+        { "when": { "color": "blue" }, "new_block": "minecraft:blue_stained_glass" },
+        { "when": { "color": "brown" }, "new_block": "minecraft:brown_stained_glass" },
+        { "when": { "color": "cyan" }, "new_block": "minecraft:cyan_stained_glass" },
+        { "when": { "color": "gray" }, "new_block": "minecraft:gray_stained_glass" },
+        { "when": { "color": "green" }, "new_block": "minecraft:green_stained_glass" },
+        { "when": { "color": "light_blue" }, "new_block": "minecraft:light_blue_stained_glass" },
+        { "when": { "color": "lime" }, "new_block": "minecraft:lime_stained_glass" },
+        { "when": { "color": "magenta" }, "new_block": "minecraft:magenta_stained_glass" },
+        { "when": { "color": "orange" }, "new_block": "minecraft:orange_stained_glass" },
+        { "when": { "color": "pink" }, "new_block": "minecraft:pink_stained_glass" },
+        { "when": { "color": "purple" }, "new_block": "minecraft:purple_stained_glass" },
+        { "when": { "color": "red" }, "new_block": "minecraft:red_stained_glass" },
+        { "when": { "color": "silver" }, "new_block": "minecraft:light_gray_stained_glass" },
+        { "when": { "color": "white" }, "new_block": "minecraft:white_stained_glass" },
+        { "when": { "color": "yellow" }, "new_block": "minecraft:yellow_stained_glass" }
+      ]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:stained_glass_pane",
+      "replacements": [{ "new_block": "minecraft:white_stained_glass_pane" }]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:log",
+      "replacements": [
+        { "when": { "old_log_type": "oak" }, "new_block": "minecraft:oak_log" },
+        { "when": { "old_log_type": "spruce" }, "new_block": "minecraft:spruce_log" },
+        { "when": { "old_log_type": "birch" }, "new_block": "minecraft:birch_log" },
+        { "when": { "old_log_type": "jungle" }, "new_block": "minecraft:jungle_log" }
+      ]
+    },
+    {
+      "removed_in": "1.13",
+      "old_block": "minecraft:log2",
+      "replacements": [
+        { "when": { "new_log_type": "acacia" }, "new_block": "minecraft:acacia_log" },
+        { "when": { "new_log_type": "dark_oak" }, "new_block": "minecraft:dark_oak_log" }
+      ]
+    }
+
+
+
+  ]
+}
