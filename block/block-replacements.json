@@ -1,14 +1,59 @@
 {
   "version": 1,
   "description": "Legacy block → modern block mapping (id + state).",
+  "ignored": {
+    "what_is_this": [
+      "This section is intended for people who want to edit this file directly.",
+      "It explains the structure and meaning of this JSON file."
+    ],
+    "ui_only_keys": [
+      "[Note] These keys are optional.",
+      "[Note] They are shown only for editing this JSON file and do not affect actual processing.",
+      "$.description",
+      "$.entries[*].removed_in      <- The Minecraft version in which this legacy block ID was removed"
+    ],
+    "replacement_rules": [
+      "[Note] Each legacy block can have one or more replacement rules.",
+      "[Note] The first matching rule in the replacements array will be used.",
+      "$.entries[*].replacements: []",
+      "$.entries[*].replacements[*].when?: { key: value, ... }",
+      "    Both keys and values must be strings.",
+      "$.entries[*].replacements[*].new_block: \"minecraft:stone_bricks\"",
+      "$.entries[*].replacements[*].new_state?: { key: value, ... }",
+      "    Both keys and values must be strings."
+    ]
+  },
   "entries": [
 
 
+    {
+      "removed_in": "1.21.111",
+      "old_block": "minecraft:chain",
+      "replacements": [{ "new_block": "minecraft:iron_chain" }]
+    },
 
     {
       "removed_in": "1.21.40",
       "old_block": "minecraft:skull",
       "replacements": [{ "new_block": "minecraft:zombie_head" }]
+    },
+
+
+
+    {
+      "removed_in": "1.21.30",
+      "old_block": "minecraft:colored_torch_rg",
+      "replacements": [{ "new_block": "minecraft:colored_torch_red" }]
+    },
+    {
+      "removed_in": "1.21.30",
+      "old_block": "minecraft:colored_torch_bp",
+      "replacements": [{ "new_block": "minecraft:colored_torch_blue" }]
+    },
+    {
+      "removed_in": "1.21.30",
+      "old_block": "minecraft:chemistry_table",
+      "replacements": [{ "new_block": "minecraft:compound_creator" }]
     },
 
 

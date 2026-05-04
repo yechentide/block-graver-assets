@@ -1,6 +1,29 @@
 {
   "version": 1,
   "description": "Consolidated modern block attributes (color, opaque, liquid, plant).",
+  "ignored": {
+    "what_is_this": [
+      "This section is intended for people who want to edit this file directly.",
+      "It explains the structure and meaning of this JSON file."
+    ],
+    "ui_only_keys": [
+      "[Note] These keys are optional.",
+      "[Note] They are shown only for editing this JSON file and do not affect actual processing.",
+      "$.description",
+      "$.entries[*].introduced_in   <- The Minecraft version in which this block ID was introduced",
+      "$.entries[*].removed_in      <- The Minecraft version in which this block ID was removed"
+    ],
+    "state_based_overrides": [
+      "[Note] Each block's value can be overridden based on its state.",
+      "[Note] The order of keys inside each state does not matter.",
+      "[Note] If multiple overrides match, the first one in the overrides array will be used.",
+      "$.entries[*].overrides: []",
+      "$.entries[*].overrides[*].state: { key: value, ... }",
+      "    Both keys and values must be strings.",
+      "$.entries[*].overrides[*].value: { color?: \"#000000\", opaque?: true, liquid?: false, plant?: false }",
+      "    Specify only the keys you want to override. Color supports #RRGGBB and #RRGGBBAA."
+    ]
+  },
   "fallback": { "color": "#000000FF", "opaque": true, "liquid": false, "plant": false },
   "entries": [
     {
@@ -188,6 +211,23 @@
       "id": "minecraft:light_block_15",
       "default": { "color": "#4F4F4F", "opaque": false, "liquid": false, "plant": false }
     },
+    {
+      "id": "minecraft:test_block",
+      "default": { "color": "#B28149", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:test_instance_block",
+      "default": { "color": "#615958", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:dried_ghast",
+      "default": { "color": "#A59494", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+
     {
       "id": "minecraft:nether_wart_block",
       "default": { "color": "#842C2C", "opaque": true, "liquid": false, "plant": false }
@@ -1086,7 +1126,7 @@
     },
     {
       "id": "minecraft:pale_hanging_moss",
-      "default": { "color": "#848484", "opaque": true, "liquid": false, "plant": false }
+      "default": { "color": "#848484", "opaque": true, "liquid": false, "plant": true }
     },
     {
       "id": "minecraft:hanging_roots",
@@ -1305,6 +1345,10 @@
       "default": { "color": "#844DB0", "opaque": false, "liquid": false, "plant": true }
     },
     {
+      "id": "minecraft:golden_dandelion",
+      "default": { "color": "#D7CD42", "opaque": false, "liquid": false, "plant": true }
+    },
+    {
       "id": "minecraft:sponge",
       "default": { "color": "#C5C52C", "opaque": true, "liquid": false, "plant": false }
     },
@@ -1451,6 +1495,10 @@
     {
       "id": "minecraft:soul_torch",
       "default": { "color": "#4F4F4F", "opaque": false, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:torch_facing_direction",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
     },
     {
       "id": "minecraft:sea_pickle",
@@ -2363,7 +2411,7 @@
       "default": { "color": "#7B663E", "opaque": false, "liquid": false, "plant": false }
     },
     {
-      "id": "minecraft:chain",
+      "id": "minecraft:iron_chain",
       "default": { "color": "#4F4F4F", "opaque": true, "liquid": false, "plant": false }
     },
     {
@@ -2602,6 +2650,8 @@
       "id": "minecraft:resin_brick_wall",
       "default": { "color": "#89461F", "opaque": true, "liquid": false, "plant": false }
     },
+
+
     {
       "id": "minecraft:oak_fence",
       "default": { "color": "#7B663E", "opaque": true, "liquid": false, "plant": false }
@@ -2654,6 +2704,8 @@
       "id": "minecraft:warped_fence",
       "default": { "color": "#416D84", "opaque": true, "liquid": false, "plant": false }
     },
+
+
     {
       "id": "minecraft:fence_gate",
       "default": { "color": "#7B663E", "opaque": true, "liquid": false, "plant": false }
@@ -2702,6 +2754,58 @@
       "id": "minecraft:warped_fence_gate",
       "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
     },
+
+
+    {
+      "id": "minecraft:oak_shelf",
+      "default": { "color": "#7B663E", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:spruce_shelf",
+      "default": { "color": "#6F4A2A", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:birch_shelf",
+      "default": { "color": "#D5C98C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:jungle_shelf",
+      "default": { "color": "#825E42", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:acacia_shelf",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:dark_oak_shelf",
+      "default": { "color": "#58412C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:mangrove_shelf",
+      "default": { "color": "#842C2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:cherry_shelf",
+      "default": { "color": "#B4988A", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:pale_oak_shelf",
+      "default": { "color": "#DCD9D3", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:bamboo_shelf",
+      "default": { "color": "#C5C52C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:crimson_shelf",
+      "default": { "color": "#7F3653", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:warped_shelf",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
     {
       "id": "minecraft:normal_stone_stairs",
       "default": { "color": "#606060", "opaque": true, "liquid": false, "plant": false }
@@ -2930,6 +3034,212 @@
       "id": "minecraft:waxed_oxidized_cut_copper_stairs",
       "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
     },
+
+
+    {
+      "id": "minecraft:copper_bars",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_copper_bars",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_copper_bars",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_copper_bars",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_copper_bars",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_bars",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_bars",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_bars",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:copper_chain",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_copper_chain",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_copper_chain",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_copper_chain",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_copper_chain",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_chain",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_chain",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_chain",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:copper_chest",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_copper_chest",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_copper_chest",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_copper_chest",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_copper_chest",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_chest",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_chest",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_chest",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:copper_golem_statue",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_copper_golem_statue",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_copper_golem_statue",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_copper_golem_statue",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_copper_golem_statue",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_golem_statue",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_golem_statue",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_golem_statue",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:copper_lantern",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_copper_lantern",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_copper_lantern",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_copper_lantern",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_copper_lantern",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_lantern",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_lantern",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_lantern",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
+    {
+      "id": "minecraft:lightning_rod",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:exposed_lightning_rod",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:weathered_lightning_rod",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:oxidized_lightning_rod",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_lightning_rod",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_exposed_lightning_rod",
+      "default": { "color": "#327A78", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_weathered_lightning_rod",
+      "default": { "color": "#745C54", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
+      "id": "minecraft:waxed_oxidized_lightning_rod",
+      "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
+    },
+
+
     {
       "id": "minecraft:resin_brick_stairs",
       "default": { "color": "#89461F", "opaque": true, "liquid": false, "plant": false }
@@ -3911,6 +4221,10 @@
       "default": { "color": "#126C73", "opaque": true, "liquid": false, "plant": false }
     },
     {
+      "id": "minecraft:copper_block_chest",
+      "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
+    },
+    {
       "id": "minecraft:copper_grate",
       "default": { "color": "#BA6D2C", "opaque": true, "liquid": false, "plant": false }
     },
@@ -4158,6 +4472,9 @@
       "id": "minecraft:lodestone",
       "default": { "color": "#DCDCDC", "opaque": true, "liquid": false, "plant": false }
     },
+
+
+
     {
       "id": "minecraft:white_wool",
       "default": { "color": "#DCDCDC", "opaque": true, "liquid": false, "plant": false }
@@ -4746,6 +5063,9 @@
       "id": "minecraft:hard_black_stained_glass_pane",
       "default": { "color": "#4F4F4F", "opaque": false, "liquid": false, "plant": false }
     },
+
+
+
     {
       "id": "minecraft:element_0",
       "default": { "color": "#000000", "opaque": true, "liquid": false, "plant": false }
